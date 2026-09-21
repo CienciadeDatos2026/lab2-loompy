@@ -18,7 +18,7 @@
   3. **López, Tomas Agustin**
   4. **Martínez, Agustín Francisco**
   5. **Peralta Ruiz, Nadine Andrea**
-  6. **Sandoval, Matías**
+  6. **Sandoval, Matías Agustín**
 
 ---
 
@@ -67,23 +67,23 @@ El capítulo aborda cómo representar la magnitud o cantidad de un conjunto de v
 
 ## 👥 División de Tareas entre los 6 Integrantes
 
-Para garantizar que todos participen de manera equitativa y cubran los requerimientos de la cátedra (notebook de limpieza, notebook principal con cuartetos **Ideal / Ugly / Bad / Wrong**, informe en README y exposición en clase), el trabajo se distribuye de la siguiente forma
+Para garantizar una colaboración fluida y ordenada, todo el desarrollo está unificado en un único notebook principal: `notebooks/visualizing_amounts.ipynb`. El trabajo se distribuye de la siguiente forma:
 
-| Integrante | Rol / Eje Temático|
-|---|---|
-| **Castro, Mauricio Nicolás** | **Pipeline & Limpieza de Datos** |
-| **Sandoval, Matías** | **Gráficos de Barras Simples (Eje Cero, Orientación y Ordenamiento)** |
-| **López, Tomas Agustin** | **Barras Agrupadas vs. Small Multiples** |
-| **Martínez, Agustín Francisco** | **Barras Apiladas (Composición y Validez Aditiva)** |
-| **Peralta Ruiz, Nadine Andrea** | **Gráficos de Puntos (Cleveland Dot Plots)** |
-| **Lopez Gutierrez, Daniel Benjamin** | **Mapas de Calor (Heatmaps) & Coordinación de Exposición** |
+| Integrante | Rol / Eje Temático | Sección en Notebook |
+|---|---|---|
+| **Castro, Mauricio Nicolás** | **Pipeline & Limpieza de Datos** | Sección 1 |
+| **Sandoval, Matías Agustín** | **Gráficos de Barras Simples (Eje Cero, Orientación y Ordenamiento)** | Sección 2 |
+| **López, Tomas Agustin** | **Barras Agrupadas vs. Small Multiples** | Sección 3 |
+| **Martínez, Agustín Francisco** | **Barras Apiladas (Composición y Validez Aditiva)** | Sección 4 |
+| **Peralta Ruiz, Nadine Andrea** | **Gráficos de Puntos (Cleveland Dot Plots)** | Sección 5 |
+| **Lopez Gutierrez, Daniel Benjamin** | **Mapas de Calor (Heatmaps) & Coordinación de Exposición** | Sección 6 |
 
 
 ## 🗂️ Dataset y Preparación de Datos
 
 - **Fuente:** [Properati Argentina Dataset](https://www.kaggle.com/datasets/alejandroczernikier/properati-argentina-dataset) (Kaggle).
 - **Enfoque de trabajo:** Se reutiliza el conocimiento y recorte del Lab 1 (inmuebles en Argentina/CABA, operaciones de venta/alquiler, variables de precio, superficie y ubicación).
-- **Procesamiento:** Toda la limpieza previa y cálculo de agregaciones necesarias para representar montos se documenta paso a paso en `notebooks/01_limpieza.ipynb`.
+- **Procesamiento:** Toda la limpieza previa y normalización de variables se encuentra integrada en la **Sección 1** de `notebooks/visualizing_amounts.ipynb`, preservando registros sin eliminar filas por valores nulos.
 
 ---
 
@@ -118,15 +118,15 @@ Para garantizar que todos participen de manera equitativa y cubran los requerimi
    ```bash
    jupyter lab
    ```
-5. Ejecutar primero `notebooks/01_limpieza.ipynb` y luego `notebooks/02_visualizaciones.ipynb`.
+5. Abrir y ejecutar directamente `notebooks/visualizing_amounts.ipynb`.
 
 ---
 
 ## 📋 Checklist de Entrega
 
-- [ ] `01_limpieza.ipynb` documenta todas las decisiones y filtros sobre Properati.
-- [ ] `02_visualizaciones.ipynb` contiene los casos seleccionados con sus cuatro variantes (**Ideal**, **Ugly**, **Bad**, **Wrong**) y explicaciones.
-- [ ] No hay código ni salidas redundantes; celdas limpias y reproducibles de punta a punta (`Run All`).
+- [ ] `visualizing_amounts.ipynb` contiene el pipeline de limpieza (Sección 1) y los cuartetos (**Ideal**, **Ugly**, **Bad**, **Wrong**) con sus justificaciones teóricas (Secciones 2 a 6).
+- [ ] No hay código redundante; notebook ejecutable de punta a punta (`Run All`) de manera reproducible.
+- [ ] Salidas limpiadas antes de commitear para evitar diffs pesados en Git.
 - [ ] README completo actuando como informe técnico del lab.
 - [ ] Tag de entrega creado en Git antes de la fecha límite (martes 22/09, 18:00 hs).
 
